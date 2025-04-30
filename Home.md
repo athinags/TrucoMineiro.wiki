@@ -1,1 +1,1 @@
-Welcome to the TrucoMineiro wiki!
+Bem-Vindo(a) à wiki do TrucoMineiro!
